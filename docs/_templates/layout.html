@@ -1,0 +1,27 @@
+{% extends "!layout.html" %}
+{% block relbar1 %}{% endblock %}
+{% block relbar2 %}{% endblock %}
+{% block header %}
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="{{ pathto('index') }}"><img src="{{ pathto('_static/logo_packed.png',1) }}" alt="">Tendril</a>
+<span class="label">Documentation</span>
+<form role="search" action="{{ pathto('search') }}" method="get">
+<input aria-label="Search documentation" type="search" name="q" placeholder="Search documentation">
+<button aria-label="Submit search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button></form>
+</div></header>
+{% endblock %}
+{% block content %}
+<div class="wrap grid">
+<nav aria-label="Guides"><strong>Documentation</strong>
+{% for page,caption in [('index','Overview'),('packages','Package catalogue'),('namespaces','Shared namespaces'),('development','Package development')] %}
+<a href="{{ pathto(page) or '#' }}"{% if pagename == page %} aria-current="page"{% endif %}>{{ caption }}</a>
+{% endfor %}
+</nav>
+<main id="main" class="body {{ pagename }}" role="main">
+{% if pagename == 'index' %}<img class="mark" src="{{ pathto('_static/logo.png',1) }}" alt="">{% endif %}
+{% block body %}{% endblock %}
+{% if next %}<a class="next" href="{{ next.link }}">Next &nbsp; → &nbsp; {{ next.title }}</a>{% endif %}
+</main></div>
+{% endblock %}
+{% block footer %}<footer class="wrap">Tendril Framework &nbsp; / &nbsp; Python documentation</footer>{% endblock %}
