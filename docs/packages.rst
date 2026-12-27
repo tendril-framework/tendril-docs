@@ -25,6 +25,12 @@ For Python import paths, see :doc:`namespaces`.
 Development tools
 -----------------
 
+`tendril-sphinx <https://pypi.org/project/tendril-sphinx/>`_ supplies the theme
+for this portal. In a package documentation environment, install
+``tendril-sphinx`` and set ``html_theme = "tendril"`` in ``conf.py``.
+The sidebar follows the local Sphinx table of contents.
+See the `theme source and examples <https://github.com/tendril-framework/tendril-sphinx/tree/v0.1.0/docs>`_.
+
 `cookiecutter-tendril-package <https://github.com/tendril-framework/cookiecutter-tendril-package>`_
 contains the original package template. Its legacy packaging and CI settings
 predate the :doc:`current guidelines for new distributions <development>`.

@@ -16,8 +16,8 @@ python -m http.server 8000 --bind 127.0.0.1 --directory _build/html
 ```
 
 Visit <http://127.0.0.1:8000/>. Local search covers this build only.
-The theme lives in docs/_templates and docs/_static. Original artwork is from
-cookiecutter-tendril-package revision 5c5d61c.
+The theme and original artwork come from tendril-sphinx. To preview a newer
+compatible release, upgrade the theme in this environment and rebuild.
 
 ## First publication
 
