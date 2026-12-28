@@ -1,6 +1,7 @@
 """Public Tendril documentation. Builds without any framework checkout."""
 project = "Tendril"
-author = "Tendril Framework"
+author = "Chintalagiri Shashank"
+copyright = "2026, Chintalagiri Shashank"
 language = "en"
 html_title = "Tendril documentation"
 html_theme = "tendril"

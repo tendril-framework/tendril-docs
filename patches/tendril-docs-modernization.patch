@@ -1,0 +1,13 @@
+diff --git a/docs/conf.py b/docs/conf.py
+index ab50d98..5c9cbc5 100644
+--- a/docs/conf.py
++++ b/docs/conf.py
+@@ -1,6 +1,7 @@
+ """Public Tendril documentation. Builds without any framework checkout."""
+ project = "Tendril"
+-author = "Tendril Framework"
++author = "Chintalagiri Shashank"
++copyright = "2026, Chintalagiri Shashank"
+ language = "en"
+ html_title = "Tendril documentation"
+ html_theme = "tendril"
