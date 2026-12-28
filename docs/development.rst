@@ -49,5 +49,9 @@ Document the result
 
 Keep the reference material beside the package source. Include a standalone
 example, integration notes where relevant and a public API reference. Explain
-which distribution supplies each example import. Link the package guide from
-the :doc:`catalogue <packages>` when its documentation is published.
+which distribution supplies each example import.
+
+After verifying the published distribution
+and its documentation, update the :doc:`catalogue <packages>` in
+``tendril-docs``. Add the repository name, category, summary and public links
+to ``docs/catalogue.toml``. The portal generates the listing at build time.

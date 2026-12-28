@@ -1,0 +1,30 @@
+# Public entries only. The first appearance of a category sets its position.
+[tendril-utils-core]
+category = "Core utilities"
+summary = "Manage configuration and logging, discover modules in shared namespaces and inspect installed package versions."
+pypi = true
+legacy_docs = "https://tendril-utils-core.readthedocs.io/en/latest/"
+
+[tendril-utils-yaml]
+category = "Core utilities"
+summary = "Combine trusted YAML files into one document. Split large sections into directories and keep list items in filename order."
+pypi = true
+docs = "https://docs.tendril.link/projects/tendril-utils-yaml/en/latest/"
+guide = "usage.html"
+api = "api.html"
+
+[tendril-sphinx]
+category = "Development tools"
+summary = "Build a package documentation site with the shared Tendril theme and local navigation. Use package_config to load the Sphinx defaults."
+pypi = true
+docs = "https://docs.tendril.link/projects/tendril-sphinx/en/latest/"
+guide = "usage.html"
+api = "api.html#tendril_sphinx.package_config"
+
+[cookiecutter-tendril-package]
+category = "Development tools"
+summary = "Create a Python package with native namespaces, Hatchling, tox, a Sphinx guide and GitHub Actions workflows."
+
+[tendril-workflows]
+category = "Development tools"
+summary = "Run shared build and validation jobs in GitHub Actions. Each package keeps its own test definitions and publishing job."

@@ -19,6 +19,25 @@ Visit <http://127.0.0.1:8000/>. Local search covers this build only.
 The theme and original artwork come from tendril-sphinx. To preview a newer
 compatible release, upgrade the theme in this environment and rebuild.
 
+## Maintain the public catalogue
+
+Edit [docs/catalogue.toml](docs/catalogue.toml) to add or update a listing.
+The table name is the repository name under tendril-framework. Each entry
+has a category and a one-line plain-text summary. The first occurrence of a
+category sets its position. Entries within each category follow file order.
+
+- Set `pypi = true` only for a published distribution with the same name.
+- Use `docs` for the verified HTTPS documentation root, including the final
+  slash. Optional `guide` and `api` paths are relative to that root.
+  Use `legacy_docs` instead for an older standalone site.
+- Keep versions on PyPI. Keep internal notes and infrastructure fixtures
+  out of this public registry. Adding a subproject does not add a listing.
+
+The Sphinx extension in `docs/_ext/` generates sections in memory and checks
+the registry during the normal build. No separate generator or network lookup
+is needed. Keep the marker in `docs/packages.rst`. Verify the rendered links
+before pushing. Run `python -m unittest discover -s tests` to test the registry.
+
 ## First publication
 
 1. Publish the contents of this directory as the repository root, including
@@ -30,7 +49,7 @@ compatible release, upgrade the theme in this environment and rebuild.
    Verify HTTPS, navigation, favicon, search and the root redirect.
 4. Add a public package site through the parent project's Subprojects settings.
    Confirm the chosen alias before linking /projects/ALIAS/en/latest/ from
-   docs/packages.rst. Attaching a subproject redirects its original project domain.
+   docs/catalogue.toml. Attaching a subproject redirects its original project domain.
    Test the previous URL and search from the parent for a unique child term.
    Keep a link back to the parent portal in each child. Search from a child
    does not automatically cover its siblings.
