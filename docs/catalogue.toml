@@ -3,7 +3,9 @@
 category = "Core utilities"
 summary = "Manage configuration and logging, discover modules in shared namespaces and inspect installed package versions."
 pypi = true
-legacy_docs = "https://tendril-utils-core.readthedocs.io/en/latest/"
+docs = "https://docs.tendril.link/projects/tendril-utils-core/en/latest/"
+guide = "usage/standalone.html"
+api = "api/index.html"
 
 [tendril-utils-yaml]
 category = "Core utilities"

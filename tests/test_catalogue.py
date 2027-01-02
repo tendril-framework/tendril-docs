@@ -23,6 +23,10 @@ class CatalogueTests(unittest.TestCase):
             "https://docs.tendril.link/projects/tendril-utils-yaml/en/latest/", result
         )
         self.assertIn("https://pypi.org/project/tendril-utils-yaml/", result)
+        core = "https://docs.tendril.link/projects/tendril-utils-core/en/latest/"
+        for page in ("", "usage/standalone.html", "api/index.html"):
+            self.assertIn(core + page, result)
+        self.assertNotIn("tendril-utils-core.readthedocs.io", result)
         self.assertNotIn("tendril-example", result)
         self.assertNotIn("pypi.org/project/tendril-workflows/", result)
 
