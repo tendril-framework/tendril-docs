@@ -31,6 +31,14 @@ docs = "https://docs.tendril.link/projects/tendril-utils-fsutils/en/latest/"
 guide = "usage/standalone.html"
 api = "api/index.html"
 
+[tendril-utils-db]
+category = "Core utilities"
+summary = "Manage PostgreSQL sessions, discover SQLAlchemy models and run Alembic migrations."
+pypi = true
+docs = "https://docs.tendril.link/projects/tendril-utils-db/en/latest/"
+guide = "usage/standalone.html"
+api = "api/index.html"
+
 [tendril-sphinx]
 category = "Development tools"
 summary = "Build a package documentation site with the shared Tendril theme and local navigation. Use package_config to load the Sphinx defaults."
