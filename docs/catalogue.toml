@@ -23,6 +23,14 @@ docs = "https://docs.tendril.link/projects/tendril-utils-yaml/en/latest/"
 guide = "usage.html"
 api = "api.html"
 
+[tendril-utils-fsutils]
+category = "Core utilities"
+summary = "Manage temporary files, keep numbered backups and work with local and virtual filesystems."
+pypi = true
+docs = "https://docs.tendril.link/projects/tendril-utils-fsutils/en/latest/"
+guide = "usage/standalone.html"
+api = "api/index.html"
+
 [tendril-sphinx]
 category = "Development tools"
 summary = "Build a package documentation site with the shared Tendril theme and local navigation. Use package_config to load the Sphinx defaults."
