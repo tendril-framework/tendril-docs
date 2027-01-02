@@ -7,6 +7,14 @@ docs = "https://docs.tendril.link/projects/tendril-utils-core/en/latest/"
 guide = "usage/standalone.html"
 api = "api/index.html"
 
+[tendril-config]
+category = "Core utilities"
+summary = "Select a Tendril instance, load application settings and contribute configuration plugins."
+pypi = true
+docs = "https://docs.tendril.link/projects/tendril-config/en/latest/"
+guide = "usage/standalone.html"
+api = "api/index.html"
+
 [tendril-utils-yaml]
 category = "Core utilities"
 summary = "Combine trusted YAML files into one document. Split large sections into directories and keep list items in filename order."
