@@ -1,9 +1,12 @@
-# Tendril documentation contributors
+# Tendril documentation
 
-Review requests are read-only. Limit edits to the assigned public documentation.
-When available, consult ../tendril-development/AGENTS.md for the shared working
-agreement. Keep private records and grants outside this repository and its builds.
-The owner controls publication, DNS and repository changes. Avoid inventing APIs,
-package entries or deployment status. Check examples against the named distribution.
-Run the README build with warnings as errors. Test links, search and narrow screens.
-Report changed pages, evidence, tests, limitations and any proposed central updates.
+Reviews are read-only. Edit only assigned public content. Keep private data
+out of builds. The owner controls publication, DNS and repository changes.
+Follow `../tendril-development/AGENTS.md` when available.
+
+Check changed content against the package. Update `docs/catalogue.toml` only
+for missing or stale entries. Confirm the [strict build](README.md#local-preview)
+locally or in CI. Verify affected URLs after deployment.
+
+Only review, test or change templates, layout, search or infrastructure
+during an explicitly assigned scaffolding pass.
